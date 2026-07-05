@@ -3,6 +3,9 @@
 An AI-inspired Resume Analyzer built using **HTML & CSS** that helps users visualize resume quality through a modern ATS-style dashboard.
 
 #LIVE DEMO:
+https://airesume-analyz.netlify.app/
+
+## GITHUB Repository:
 https://debugwithyash.github.io/AI-RESUME-ANALYZER/
 
 ## 🚀 Features
